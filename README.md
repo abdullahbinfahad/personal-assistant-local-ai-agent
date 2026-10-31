@@ -1,5 +1,10 @@
 # Personal Assistant Local
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![MIT License](https://img.shields.io/badge/License-MIT-green)
+![Privacy First](https://img.shields.io/badge/Privacy-100%25_local-brightgreen)
+![Ollama](https://img.shields.io/badge/Powered_by-Ollama-black)
+
 > A private, local-first personal workspace for Ollama chat, selected-file analysis, practical PDF tools, and optional local task automation.
 
 Personal Assistant Local is an original, loopback-only application. It is not affiliated with, endorsed by, or a replacement for any hosted AI service. It runs Chat through a locally installed Ollama model and keeps the browser bridge on `127.0.0.1`.
@@ -49,3 +54,7 @@ Build output is copied into `app/web/` by the launchers and served by the loopba
 ## License
 
 Released under the [MIT License](LICENSE).
+
+## 🔍 Keywords
+
+local AI assistant, private AI assistant, Ollama chat, offline AI, local-first app, PDF tools, PDF merge split, privacy AI, self-hosted assistant, TypeScript, FastAPI, personal workspace, no cloud AI
